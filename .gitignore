@@ -1,0 +1,22 @@
+# Compiled shared libraries & object files
+*.so
+*.dll
+*.dylib
+*.o
+*.obj
+*.exp
+*.lib
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Benchmark & temporary outputs
+*.aplr
+*.restored
+everyday_samples/
+test_payload.*
